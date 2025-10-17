@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/about.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Scout
+  * Template URL: https://bootstrapmade.com/scout-bootstrap-multipurpose-template/
+  * Updated: May 05 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+<!-- Translator Placement -->
+<div id="google_translate_element"></div>
+
+<!-- Translator Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+       // Site starts in Italian
+      includedLanguages: 'it,en,de,fr,es,zh-CN', // Allowed translations
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li><a href="global.html">Global Travel</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+      <style>
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+  background: #f6eaea;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  gap: 40px;
+}
+
+.travel-card {
+  flex: 0 0 300px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  overflow: hidden;
+  opacity: 0.8;
+  transform: scale(0.95);
+}
+
+.travel-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  opacity: 1;
+}
+
+.travel-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.travel-card:hover img {
+  transform: scale(1.1);
+}
+
+.travel-card-title {
+  padding: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.travel-card.active {
+  transform: scale(1.05);
+  opacity: 1;
+}
+
+.nav {
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  border: none;
+  font-size: 28px;
+  padding: 10px 16px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  user-select: none;
+  transition: background 0.3s;
+}
+
+.nav:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+.nav.prev {
+  margin-right: 20px;
+}
+
+.nav.next {
+  margin-left: 20px;
+}
+
+@media (max-width: 1024px) {
+  .travel-card {
+    flex: 0 0 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .travel-card {
+    flex: 0 0 220px;
+  }
+}
+
+@media (max-width: 500px) {
+  .travel-card {
+    flex: 0 0 90%;
+  }
+}
+</style>
+
+<div class="carousel-wrapper" id="carousel">
+  <button class="nav prev">&#10094;</button>
+  <div class="carousel-viewport">
+    <div class="carousel-track">
+      <!-- Add cards here -->
+      <div class="travel-card"><a href="Rome.html"><img src="assets/img/global/1.jpg"><div class="travel-card-title">ROME FROM 1500 EURO</div></a></div>
+      <div class="travel-card"><a href="florence.html"><img src="assets/img/global/2.jpg"><div class="travel-card-title">FLORENCE FROM 800 EURO</div></a></div>
+      <div class="travel-card"><a href="naples.html"><img src="assets/img/global/3.jpg"><div class="travel-card-title">NAPLES FROM 1500 EURO</div></a></div>
+      <div class="travel-card"><a href="sardinia.html"><img src="assets/img/global/4.png"><div class="travel-card-title">SARDINIA FROM 1500 EURO</div></a></div>
+      <div class="travel-card"><a href="egypt.html"><img src="assets/img/global/5.png"><div class="travel-card-title">EGYPT FROM 1500 EURO</div></a></div>
+      <div class="travel-card"><a href="global.html"><img src="assets/img/global/6.png"><div class="travel-card-title">MEXICO FROM 2500 EURO</div></a></div>
+      <div class="travel-card"><a href="global.html"><img src="assets/img/global/7.png"><div class="travel-card-title">NORWAY FROM 3000 EURO</div></a></div>
+      <div class="travel-card"><a href="iceland.html"><img src="assets/img/global/8.png"><div class="travel-card-title">ICELAND FROM 3000 EURO</div></a></div>
+      <div class="travel-card"><a href="PHILIPPINES.html"><img src="assets/img/global/9.png"><div class="travel-card-title">PHILIPPINES FROM 2500 EURO</div></a></div>
+      <div class="travel-card"><a href="travel.html"><img src="assets/img/global/10.jpg"><div class="travel-card-title">TRAVEL TAILOR-MADE</div></a></div>
+      <div class="travel-card"><a href="egypt.html"><img src="assets/img/global/11.png"><div class="travel-card-title">EGYPT FROM 1500 EURO</div></a></div>
+      <div class="travel-card"><a href="about.html"><img src="assets/img/global/13.jpg"><div class="travel-card-title">RESORT ALL INCLUSIVE</div></a></div>
+    </div>
+  </div>
+  <button class="nav next">&#10095;</button>
+</div>
+
+<script>
+const track = document.querySelector('.carousel-track');
+const cards = document.querySelectorAll('.travel-card');
+const prevBtn = document.querySelector('.nav.prev');
+const nextBtn = document.querySelector('.nav.next');
+
+let currentIndex = 0;
+const visibleCards = 3;
+const totalCards = cards.length;
+
+function updateCarousel() {
+  cards.forEach(card => card.classList.remove('active'));
+  for (let i = currentIndex; i < currentIndex + visibleCards; i++) {
+    if (cards[i]) cards[i].classList.add('active');
+  }
+
+  const cardWidth = cards[0].offsetWidth + 40;
+  const offset = currentIndex * cardWidth;
+  track.style.transform = `translateX(-${offset}px)`;
+}
+
+prevBtn.addEventListener('click', () => {
+  currentIndex = (currentIndex - 1 + totalCards) % totalCards;
+  updateCarousel();
+});
+
+nextBtn.addEventListener('click', () => {
+  currentIndex = (currentIndex + 1) % totalCards;
+  updateCarousel();
+});
+
+// Auto-slide
+let autoSlide = setInterval(() => {
+  currentIndex = (currentIndex + 1) % totalCards;
+  updateCarousel();
+}, 3000);
+
+// Pause on hover
+const wrapper = document.getElementById("carousel");
+wrapper.addEventListener("mouseenter", () => clearInterval(autoSlide));
+wrapper.addEventListener("mouseleave", () => {
+  autoSlide = setInterval(() => {
+    currentIndex = (currentIndex + 1) % totalCards;
+    updateCarousel();
+  }, 3000);
+});
+
+updateCarousel();
+</script>
+
+
+
+
+<section style="height:5px">
+<div style="text-align:center; margin-top: -30px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact
+  </button></a>
+</div>
+</section>
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+           <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+<script>
+  function scrollLeft() {
+    document.getElementById("scroll-container").scrollBy({
+      left: -320,
+      behavior: 'smooth'
+    });
+  }
+
+  function scrollRight() {
+    document.getElementById("scroll-container").scrollBy({
+      left: 320,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+  
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+
+</html>

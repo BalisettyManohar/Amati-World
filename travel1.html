@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/about.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Scout
+  * Template URL: https://bootstrapmade.com/scout-bootstrap-multipurpose-template/
+  * Updated: May 05 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+<!-- Translator Placement -->
+<div id="google_translate_element"></div>
+
+<!-- Translator Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+       // Site starts in Italian
+      includedLanguages: 'it,en,de,fr,es,zh-CN', // Allowed translations
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li><a href="global.html">Global Travel</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+
+
+    <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+
+    main {
+      animation: fadeInMain 1s ease-in-out;
+    }
+
+    @keyframes fadeInMain {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .scroll-wrapper {
+      padding: 40px 20px;
+      background: #f6eaea;
+    }
+
+    .scroll-heading {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .travel-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: slideUp 0.5s ease-in-out;
+      overflow: hidden;
+    }
+
+    .travel-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .travel-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .travel-card-title {
+      padding: 15px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Desktop view (force 3 columns on wider screens) */
+    @media (min-width: 1024px) {
+      .grid-container {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Tablet view */
+    @media (max-width: 1023px) and (min-width: 600px) {
+      .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    /* Mobile view */
+    @media (max-width: 599px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; font-family: Arial, sans-serif;">
+
+  <!-- Banner Image -->
+  <div style="width: 100%;">
+    <img src="assets/img/creative/6a.png" alt="Banner" style="width: 100%; max-height: 450px; object-fit: contain; display: block; background-color: #555;">
+  </div>
+
+  <!-- Main Section -->
+  <section style="padding: 40px 20px; background-color: #f9f9f9;">
+    <h2 style="text-align: center; font-size: 2rem; color: #2c3e50; margin-bottom: 30px; color: orangered;">
+      We're here to help you achieve your career and life goals
+
+<h2 style="text-align: center; font-size: 2rem; color: #2c3e50; margin-bottom: 30px; color: rgb(9, 9, 9);">Choose your dream job</h2>
+
+
+    </h2>
+
+    <!-- First Row: 3 Cards -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-bottom: 40px;">
+
+      <!-- Card 1 -->
+      <div class="fade-in" style="width: 100%; max-width: 300px; background: #fff; border-radius: 10px; 
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; padding: 20px;">
+        <img src="assets/img/trave/a.png" alt="Place 1" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+        <h2 style="font-size: 1.2rem; margin-top: 15px;">The Dream</h2>
+        <p style="color: #555;">Based on your professional dreams and desires, we will build a personalized path tailored to your needs.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="fade-in" style="width: 100%; max-width: 300px; background: #fff; border-radius: 10px; 
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; padding: 20px;">
+        <img src="assets/img/trave/b.png" alt="Place 2" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+        <h2 style="font-size: 1.2rem; margin-top: 15px;">Monitoring</h2>
+        <p style="color: #555;">We will monitor your professional progress to allow you to grow steadily.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="fade-in" style="width: 100%; max-width: 300px; background: #fff; border-radius: 10px; 
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; padding: 20px;">
+        <img src="assets/img/trave/c.png" alt="Place 3" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+        <h2 style="font-size: 1.2rem; margin-top: 15px;">Welfare</h2>
+        <p style="color: #555;">You will be supported in a guiding path for your personal well-being and to allow you to fully enjoy your life.</p>
+      </div>
+    </div>
+
+    <!-- Second Row: Centered Card -->
+    <div class="fade-in" style="display: flex; justify-content: center;">
+      <div style="width: 100%; max-width: 300px; background: #fff; border-radius: 10px; 
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; padding: 20px;">
+        <img src="assets/img/trave/d.png" alt="Place 4" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+        <h2 style="font-size: 1.2rem; margin-top: 15px;">Professional Advice</h2>
+        <p style="color: #555;">We will offer you ongoing advice based on your needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animation & Responsiveness Script -->
+  <script>
+    // Simple fade-in effect on scroll
+    window.addEventListener('scroll', function () {
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+          el.style.transition = 'all 0.6s ease-in-out';
+        }
+      });
+    });
+
+    // Initialize hidden state
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(40px)';
+      });
+    });
+  </script>
+  <script>
+  // Fade-in effect on scroll
+  window.addEventListener('scroll', function () {
+    document.querySelectorAll('.fade-in').forEach(function (el) {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'all 0.6s ease-in-out';
+      }
+    });
+  });
+
+  // Initialize hidden state
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.fade-in').forEach(function (el) {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(40px)';
+    });
+
+    // Hover effect using JS (since inline CSS can't do :hover)
+    document.querySelectorAll('.fade-in').forEach(function (card) {
+      card.style.transition = 'transform 0.3s, box-shadow 0.3s';
+      card.addEventListener('mouseover', function () {
+        card.style.transform = 'scale(1.05)';
+        card.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.2)';
+      });
+      card.addEventListener('mouseout', function () {
+        card.style.transform = 'scale(1)';
+        card.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+      });
+    });
+  });
+</script>
+
+</body>
+
+</main>
+<section style="height:5px">
+<div style="text-align:center; margin-top: -30px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact
+  </button></a>
+</div>
+</section>
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+           <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+
+<script>
+  function scrollLeft() {
+    document.getElementById("scroll-container").scrollBy({
+      left: -320,
+      behavior: 'smooth'
+    });
+  }
+
+  function scrollRight() {
+    document.getElementById("scroll-container").scrollBy({
+      left: 320,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+  
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+
+</html>

@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Font Awesome for WhatsApp icon -->
+
+
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/about.css" rel="stylesheet">
+   <link href="assets/css/creative.css" rel="stylesheet">
+
+
+  <!-- =======================================================
+  * Template Name: Scout
+  * Template URL: https://bootstrapmade.com/scout-bootstrap-multipurpose-template/
+  * Updated: May 05 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ========================================================-->
+
+
+<style>
+  .responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .image-card-style img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  @media (max-width: 992px) {
+    .responsive-grid {
+      grid-template-columns: repeat( 2fr);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .responsive-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .responsive-heading {
+      font-size: 1.6rem;
+    }
+  }
+</style>
+
+<style>
+  /* Shared Responsive Utility */
+  @media (max-width: 992px) {
+    .grid-4 {
+      grid-template-columns: repeat(3, 1fr) !important;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .grid-4 {
+      grid-template-columns: repeat(2fr) !important;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .grid-4 {
+      grid-template-columns: 1fr !important;
+    }
+  }
+
+  /* Geo-Business Section */
+  .geo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1500px;
+    margin: auto;
+  }
+
+  .geo-grid .hover-box {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #fff;
+    text-align: center;
+    transition: 0.3s ease;
+  }
+
+  .geo-grid img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+
+  .geo-business h2 {
+    font-size: 2rem;
+  }
+
+  @media (max-width: 576px) {
+    .geo-business h2 {
+      font-size: 1.5rem;
+    }
+  }
+
+  /* Activity Grid Section */
+  .activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .activity-item {
+    text-align: center;
+  }
+
+  .activity-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .activity-item p {
+    margin-top: 10px;
+  }
+
+  /* Language Section */
+  .creative-language {
+    padding: 2rem 1rem;
+  }
+
+  .sub-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .sub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .sub-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+  }
+
+  @media (max-width: 768px) {
+    .sub-grid {
+      grid-template-columns: repeat(2fr);
+    }
+  }
+
+  @media (max-width: 576px) {
+    .sub-grid {
+      grid-template-columns: 1fr;
+    }
+    .sub-item {
+      margin: 0 auto;
+    }
+  }
+
+ /* ✅ Responsive Styles for grid-4 layout */
+@media (max-width: 992px) {
+  .geo-grid.grid-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .geo-grid.grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ✅ Extra Small Mobiles */
+@media (max-width: 480px) {
+  .geo-grid.grid-4 {
+    grid-template-columns: 1fr !important;
+    gap: 10px; /* optional: tighten spacing for small screens */
+  }
+}
+
+</style>
+
+
+
+  <style>
+ /* Section and image styling */
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Centered heading over image */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-family: 'Droid Sans', Arial, sans-serif;
+  opacity: 0;
+  transform: translate(-50%, -40%);
+  animation: fadeSlideIn 1s ease-out forwards;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 1.5rem;
+    padding: 8px 20px;
+  }
+}
+</style>
+<style>
+  .sub-grid .sub-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1rem;
+    background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .sub-grid .sub-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .sub-grid .sub-item img {
+    transition: transform 0.3s ease;
+  }
+
+  .sub-grid .sub-item:hover img {
+    transform: scale(1.1);
+  }
+
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+  <!-- Translator Placement -->
+  <div id="google_translate_element"></div>
+
+  <!-- Translator Script -->
+  <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en', // Set English as the base
+      includedLanguages: 'it,en,fr,de,es,zh-CN', // Italian listed first
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li><a href="global.html">Global Travel</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+
+
+
+<section class="hero-section animated-section">
+  <div class="heading-wrapper fade-in">
+    <h2 class="section-heading">Creative School For Innovation</h2>
+  </div>
+
+  <!-- Full Width Image with Hover Effect -->
+  <div class="image-wrapper zoom-on-hover">
+  <img src="assets/img/creative/1.jpg" alt="Creative Language Icon" class="hero-image" />
+</div>
+
+
+  <!-- Centered Animated Text Section -->
+ 
+</section>
+
+
+
+<!-- 🔥 CSS Enhancements -->
+<style>
+/* Base Animations */
+.hero-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+
+@keyframes fadeSlideUp {
+  0% { opacity: 0; transform: translateY(40px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes zoomIn {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
+}
+
+/* Section Wrapper */
+.animated-section {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+/* Image Hover Effect */
+.image-wrapper {
+  overflow: hidden;
+}
+.zoom-on-hover img {
+  width: 100%;
+  transition: transform 0.6s ease;
+}
+.zoom-on-hover img:hover {
+  transform: scale(1.08);
+}
+
+/* Heading Animation */
+.fade-in {
+  animation: fadeSlideUp 1.2s ease-out forwards;
+}
+
+/* Content Animation */
+.animated-content .content-wrapper {
+  max-width: 1000px;
+  margin: auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-in-out;
+}
+.animated-content.visible .content-wrapper {
+  opacity: 1;
+  transform: translateY(0);
+}
+.content-wrapper h2 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.content-wrapper p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+  margin-top: 20px;
+}
+</style>
+<style>
+  .sub-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .sub-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+  }
+
+  .sub-item img {
+    transition: transform 0.3s ease;
+  }
+
+  .sub-item:hover img {
+    transform: scale(1.1);
+  }
+</style>
+
+
+<!-- 🚀 Scroll Animation Activation -->
+<script>
+window.addEventListener('scroll', () => {
+  const content = document.querySelector('.animated-content');
+  const sectionTop = content.getBoundingClientRect().top;
+  const trigger = window.innerHeight * 0.85;
+
+  if (sectionTop < trigger) {
+    content.classList.add('visible');
+  }
+});
+</script>
+
+
+
+
+  <!-- School of Science and Technology -->
+
+  <style>
+    .hover-box {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+    }
+    .hover-box img {
+      transition: transform 0.3s ease;
+    }
+    .hover-box:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+
+  <div class="fade-slide" onload="this.classList.add('visible')" 
+     onclick="highlight(this)" 
+     style="display: flex; border: 1px solid #ddd; border-radius: 12px; overflow: hidden; background-color: #fff; margin-bottom: 20px;">
+  </div>
+
+  <div style="text-align: center; margin-bottom: 2rem;">
+    <h2 style="font-size: 2.2rem; color: #333;">School of Science and Technology</h2>
+    <p style="color: #666; max-width: 700px; margin: 0 auto;">
+      Foster STEM engineering skills through scientific and creative lessons that can prepare you for the best engineering university.
+    </p>
+  </div>
+
+  <div class="sub-grid grid-4" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/technical.png" alt="Technical Drawing" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Technical Drawing</strong><br>Learn design and drafting techniques used in engineering.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/physics.png" alt="Physics" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Physics</strong><br>Explore the forces of nature through hands-on experiments and logic.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/geometry.png" alt="Geometry" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Geometry</strong><br>Understand spatial reasoning through shapes, angles, and theorems.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/chemistry.jpg" alt="Chemistry" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Chemistry</strong><br>Discover the building blocks of matter through reactions and lab work.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/mathematics.png" alt="Mathematics" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Mathematics</strong><br>Strengthen logic and problem-solving through numbers and functions.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/stati.jpg" alt="Statistics" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Statistics</strong><br>Analyze data and uncover patterns with real-life applications.</p>
+    </div>
+
+   <div style=" display: flex; justify-content: center;">
+  <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; transition: 0.3s ease; display: flex; flex-direction: column; align-items: center; text-align: center;">
+    <img src="assets/img/creative/science/programing.jpg" alt="Programming"
+         style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;" />
+    <p>
+      <strong>Programming(optional)</strong><br>
+      Build logic and creativity through fun coding projects and games.
+    </p>
+  </div>
+</div>
+
+
+
+
+    
+  </div>
+
+
+
+<section class="section geo-business" id="geo" style="padding: 40px 20px; background: #f8f9fa;">
+  <div style="text-align: center; margin-bottom: 2rem;">
+    <h2 style="font-size: 2.2rem; color: #333;">Master in International Geo-Business</h2>
+    <p style="color: #666; max-width: 700px; margin: 0 auto;">
+      Gain insights into the global geo-business industry, including geopolitics, logistics, and sustainable economics.
+    </p>
+  </div>
+
+              <div class="geo-grid grid-4" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1500px; margin: auto;">
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/geography.jpg" alt="Geography" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>Geography</strong><br>Explore Earth’s surface, regions, and natural environments.</p>
+                </div>
+
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/statatics2.jpg" alt="Statistics" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>Statistics</strong><br>Understand data, analysis, and interpretation in real scenarios.</p>
+                </div>
+
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/history2.jpg" alt="Contemporary History" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>Contemporary History</strong><br>Study modern global events shaping today’s world.</p>
+                </div>
+
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/world.jpg" alt="World Macroeconomics" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>World Macroeconomics</strong><br>Grasp economic systems, trade, and global finance.</p>
+                </div>
+
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/eng1.jpg" alt="English" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>English</strong><br>Improve communication and comprehension in global contexts.</p>
+                </div>
+
+                <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                  <a href="master.html"><img src="assets/img/creative/fre.jpg" alt="French" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" /></a>
+                  <p><strong>French</strong><br>Explore French culture and advanced linguistic techniques.</p>
+                </div>
+
+                <!-- Centered Wrapper for Spanish Card -->
+                <div style=" display: flex; justify-content: center;">
+                  <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+                    <a href="master.html">
+                      <img src="assets/img/creative/spa.jpg" alt="Spanish"
+                          style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px;" />
+                    </a>
+                    <p><strong>Spanish</strong><br>
+                      Engage with vibrant Spanish-speaking cultures and expression.
+                    </p>
+                  </div>
+                </div>
+
+
+    <div style="border: 1px dashed transparent;"></div>
+  </div>
+</section>
+
+<section class="scroll-wrapper" style="padding: 40px 20px; background-color: #ffffff;">
+ 
+  
+
+  <!-- Travel Card Grid (Center-Aligned Flexbox) -->
+  <div class="grid-container" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+    
+    <!-- Rome Card -->
+    <div class="travel-card" style="width: 500px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;">
+      <a href="travel1.html" style="text-decoration: none; color: inherit;">
+        <img src="assets/img/creative/6a.png" alt="Rome" style="width: 100%; height: 200px; object-fit: cover;">
+        <div class="travel-card-title" style="padding: 15px; text-align: center; font-weight: bold; background: #f4f4f4;">career service</div>
+      </a>
+    </div>
+
+    <!-- Florence Card -->
+    <div class="travel-card" style="width: 500px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;">
+      <a href="global.html" style="text-decoration: none; color: inherit;">
+        <img src="assets/img/about/123.jpg" alt="Florence" style="width: 100%; height: 200px; object-fit: cover;">
+        <div class="travel-card-title" style="padding: 15px; text-align: center; font-weight: bold; background: #f4f4f4;">school holdays</div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+ <!-- Creative Activities Subsection -->
+ <style>
+  .hover-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hover-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+
+  .hover-box img {
+    transition: transform 0.3s ease;
+  }
+
+  .hover-box:hover img {
+    transform: scale(1.05);
+  }
+</style>
+
+<!-- Creative Activities Subsection -->
+
+<section>
+  <div style="text-align:center; margin-top: -30px; padding-right: 20px;" style="margin-top: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Enroll Now
+  </button></a>
+</div>
+  <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section class="sub-section" style="padding: 2rem;">
+  <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Creative & Cultural Activities</h3>
+
+  <div class="swiper activity-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/photo.jpg" alt="Photography" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Photography</strong><br>Capture stories and emotions through lens.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/board.jpeg" alt="Board Games" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Board Games</strong><br>Logic, fun, and interaction through games.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/cucina.png" alt="Cucina" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Cucina & Nutrition</strong><br>Italian cooking and nutrition.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/sports.png" alt="Sports" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Sports Activities</strong><br>Stay fit, collaborate and build team spirit.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/videograph.jpg" alt="Videography" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Videography</strong><br>Use tools to create powerful visual stories.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/video.png" alt="Video Games" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Video Games</strong><br>Explore game design and playful ethics.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/painting.jpeg" alt="Painting" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Painting</strong><br>Let your colors speak your imagination.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 8 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/creative/creative.jpeg" alt="Creative Writing" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Creative Writing</strong><br>Express yourself through stories, poems.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 9 -->
+      <div class="swiper-slide">
+        <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+          <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+            <img src="assets/img/physical/dancing.jpeg" alt="Dance" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+            <p style="margin-top: 10px;"><strong>Dance</strong><br>Express energy and emotion through movement.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Swiper Init -->
+<script>
+  const swiper = new Swiper('.activity-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section class="sub-section" style="padding: 2rem; background-color: #f8f9fa;">
+  <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Outdoor Activities</h3>
+  <p style="text-align:center; color:#666; max-width: 700px; margin: 0 auto 2rem;">
+    Engage in refreshing outdoor activities to connect with nature, stay active, and unwind in open environments.
+  </p>
+
+  <div class="swiper outdoor-swiper">
+    <div class="swiper-wrapper"> 
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/hiking.webp" alt="Hiking" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Hiking</strong><br>Enjoy trails and connect with nature.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/biking.jpeg" alt="Biking" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Biking</strong><br>Adventure through scenic routes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/picnic.jpg" alt="Picnicking" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Picnicking</strong><br>Relax with family and fresh air.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/beach.webp" alt="Beach" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Shutterstock</strong><br>Enjoy sun, swim, and beach games.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/camping.jpg" alt="Camping" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Camping</strong><br>Stay overnight in natural settings.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/bird.jpg" alt="Bird Watching" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Bird Watching</strong><br>Spot and study wild birds.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/fishing.webp" alt="Fishing" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Fishing</strong><br>Practice patience and calm outdoors.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 8 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/outdoor/stargazing.avif" alt="Stargazing" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Stargazing</strong><br>Admire stars and constellations.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const outdoorSwiper = new Swiper('.outdoor-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+ <!--end outdoor activites-->
+
+ <!-- Relaxation Activities-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section class="sub-section" id="relaxation" style="padding: 2rem; background-color: #f8f9fa;">
+  <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Relaxation Activities</h3>
+  <p style="text-align:center; color:#666; max-width: 700px; margin: 0 auto 2rem;">
+    Rejuvenate your mind and body with calming activities for inner peace, focus, and stress relief.
+  </p>
+
+  <div class="swiper relaxation-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/reading.jpg" alt="Reading" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Reading Books</strong><br>Dive into stories and knowledge for peace.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/music.avif" alt="Listening to Music" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Listening to Music</strong><br>Relax with calming tunes or podcasts.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/watching.jpeg" alt="Watching TV Shows" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Watching Movies</strong><br>Unwind with series and cinema.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/nap.webp" alt="Taking Naps" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Taking Naps</strong><br>Recharge your energy through short rests.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/meditation.png" alt="Meditation or Yoga" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Meditation & Yoga</strong><br>Balance mind and body with calm focus.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/journaling.jpg" alt="Journaling" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Journaling</strong><br>Reflect and express your inner thoughts.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/relaxation/aromatherapy.jpeg" alt="Aromatherapy" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Aromatherapy</strong><br>Relax with scents and home spa rituals.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const relaxationSwiper = new Swiper('.relaxation-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+ <!--  end Relaxation Activities-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section class="sub-section" id="fun-social" style="padding: 2rem; background-color: #f8f9fa;">
+  <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Fun & Games Activities</h3>
+  <p style="text-align:center; color:#666; max-width: 700px; margin: 0 auto 2rem;">
+    Take part in exciting games and social moments to refresh your mind, connect with others, and enjoy memorable experiences.
+  </p>
+
+  <div class="swiper fun-social-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Fun Activities -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/boardgames.jpg" alt="Board Games" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Board or Card Games</strong><br>Enjoy timeless classics with friends and family.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/gaming.jpg" alt="Video Gaming" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Video Gaming</strong><br>Enter digital adventures and competitive fun.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/puzzles.jpeg" alt="Puzzles" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Solving Puzzles</strong><br>Boost your brain with fun challenges.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/trivia.jpeg" alt="Trivia Games" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Trivia Games</strong><br>Test your knowledge with exciting questions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/vrgames.jpeg" alt="VR Games" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Virtual Reality Games</strong><br>Step into immersive gaming experiences.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/fun/escaperoom.jpeg" alt="Escape Rooms" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Escape Rooms</strong><br>Solve puzzles in thrilling environments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Activities -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/friends.jpg" alt="Friends" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Hanging Out</strong><br>Spend time with friends and make memories.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/concerts.jpg" alt="Concerts" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Concerts & Events</strong><br>Enjoy live music, shows, and vibes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/dinner.jpeg" alt="Dinner Out" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Dinner Out</strong><br>Connect over meals in cozy places.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/clubs.jpeg" alt="Clubs & Hobbies" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Clubs & Hobby Groups</strong><br>Meet others and explore shared interests.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/volunteering.jpeg" alt="Volunteering" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Volunteering</strong><br>Help others and grow your community.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding:1rem; border:1px solid #eee; border-radius:10px; background:#fff;">
+            <img src="assets/img/social/travel.jpeg" alt="Travel" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Traveling</strong><br>Discover places and build new perspectives.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const funSocialSwiper = new Swiper('.fun-social-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+ <!-- end fun & games-->
+
+ <!-- physical activites-->
+
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section class="sub-section" id="physical" style="padding: 2rem; background-color: #f8f9fa;">
+  <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Physical Activities</h3>
+  <p style="text-align:center; color:#666; max-width: 700px; margin: 0 auto 2rem;">
+    Enhance your health, strength, and endurance through diverse physical activities for overall well-being.
+  </p>
+
+  <div class="swiper physical-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/gym.jpeg" alt="Going to the Gym" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Going to the Gym</strong><br>Build strength and stamina with structured workouts and equipment.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/dancing.jpeg" alt="Dancing" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Dancing</strong><br>Express yourself and stay fit with energetic dance routines.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/swimming.jpeg" alt="Swimming" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Swimming</strong><br>Improve cardiovascular health and muscle tone with swimming.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/yoga.jpeg" alt="Yoga or Pilates" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Yoga or Pilates</strong><br>Increase flexibility, balance, and mental calm through practice.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/martialarts.jpeg" alt="Martial Arts" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Martial Arts</strong><br>Develop discipline, self-defence skills, and physical fitness.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6 -->
+      <div class="swiper-slide">
+        <div class="hover-box" onclick="highlight(this)" style="text-align:center;">
+          <div style="padding: 1rem; border: 1px solid #ddd; border-radius: 12px; background-color: #fff;">
+            <img src="assets/img/physical/sports.jpg" alt="Playing Sports" style="width:100%; height:200px; object-fit:cover; border-radius:8px;">
+            <p style="margin-top:10px;"><strong>Playing Sports</strong><br>Play tennis, football, or any sport for fitness and fun.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const physicalSwiper = new Swiper('.physical-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+  <!-- end physical activites-->
+
+
+
+<!-- Paragraph below image -->
+<div style="text-align: center; padding: 20px;">
+  <p style="max-width: 700px; margin: 0 auto; font-size: 1.1rem; color: #555;">
+    Explore diverse languages and creative activities in an immersive and playful environment that inspires growth and expression.
+  </p>
+</div>
+
+<!-- Creative Language School -->
+<section class="section creative-language" id="language">
+  <div class="sub-section">
+    <h3 style="text-align: center;"> Forein Languages Course</h3>
+    <div class="sub-grid grid-4" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/italian.jpg" alt="Italian Language" style="width: 300px; height: 180px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Italian</strong> – Learn expressive communication through stories and local culture.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/english.png" alt="English Language" style="width: 250px; height: 150px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>English</strong> – Practice fluency and creativity with global perspectives.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/germany.png" alt="German Language" style="width: 250px; height: 150px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>German</strong> – Develop structure and logic through interactive language learning.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/french.png" alt="French Language" style="width: 250px; height: 150px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>French</strong> – Embrace culture and emotion through vibrant French lessons.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/spain.png" alt="Spanish Language" style="width: 250px; height: 150px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Spanish</strong> – Discover rhythm and storytelling in Spanish expression.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/latin1.jpg" alt="Latin Language" style="width: 250px; height: 150px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Latin</strong> – Understand roots of modern languages and historical texts.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<style>
+  .responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .image-card-style {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .image-card-style:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  @media (max-width: 1024px) {
+    .responsive-grid {
+      grid-template-columns: repeat(3, 1fr) !important;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .responsive-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .responsive-grid {
+      grid-template-columns: 1fr !important;
+    }
+
+    .responsive-heading {
+      font-size: 1.5rem !important;
+    }
+  }
+</style>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<section style="padding: 40px 20px; background-color: #ffffff;">
+  <h2 class="responsive-heading" style="text-align: center; font-size: 2rem; margin-bottom: 30px; color: #2c3e50;">
+    Tutor service included in the price
+  </h2>
+
+  <div class="swiper tutor-swiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <img src="assets/img/creative/1a.png" alt="Image 1" style="width: 100%; height: 250px; object-fit: cover; border-radius: 12px;">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="assets/img/creative/2a.png" alt="Image 2" style="width: 100%; height: 250px; object-fit: cover; border-radius: 12px;">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="assets/img/creative/3a.png" alt="Image 3" style="width: 100%; height: 250px; object-fit: cover; border-radius: 12px;">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="assets/img/creative/4a.png" alt="Image 4" style="width: 100%; height: 250px; object-fit: cover; border-radius: 12px;">
+      </div>
+
+      <div class="swiper-slide">
+        <img src="assets/img/about/1234.jpeg" alt="Image 5" style="width: 100%; height: 250px; object-fit: cover; border-radius: 12px;">
+      </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  const tutorSwiper = new Swiper('.tutor-swiper', {
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: true,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev'
+    },
+    breakpoints: {
+      992: { slidesPerView: 3 },
+      768: { slidesPerView: 2 },
+      0: { slidesPerView: 1 }
+    }
+  });
+</script>
+
+
+
+
+
+  <div class="container text-center">
+    <h2 class="price-title">Price List</h2>
+    <h4 class="sub-title">Private Lessons and Courses</h4>
+
+    <div class="table-responsive">
+      <table class="table table-bordered price-table mx-auto">
+        <tbody>
+          <tr><td>Single Lesson</td><td>$35</td></tr>
+          <tr><td>Monthly (2+1 days per week)</td><td>$390</td></tr>
+          <tr><td>Monthly Intensive (4+1 days per week)</td><td>$900</td></tr>
+          <tr><td>Quarterly (2+1 days per week)</td><td>$1000</td></tr>
+          <tr><td>Quarterly Intensive (4+1 days per week)</td><td>$2300</td></tr>
+          <tr><td>Half-Yearly (2+1 days per week)</td><td>$1800</td></tr>
+          <tr><td>Half-Yearly Intensive (4+1 days per week)</td><td>$3900</td></tr>
+          <tr><td>Yearly (2+1 days per week)</td><td>$3000</td></tr>
+          <tr><td>Yearly Intensive (4+1 days per week)</td><td>$5900</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</section>
+<style>
+.price-list-section {
+  padding: 60px 20px;
+  background: #fdfdfd;
+  font-family: 'Georgia', serif;
+}
+
+.price-title {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.sub-title {
+  font-weight: bold;
+  text-decoration: underline;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.price-table {
+  max-width: 700px;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+.price-table td {
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}
+
+.price-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+</style>
+
+
+
+<div style="text-align:center; margin-top: -30px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact 
+  </button></a>
+</div>   
+
+<br>
+<p style="text-align: center;">Are you or your family struggling financially? Bring a paying friend with you, you won't pay anything. </p>
+
+
+
+
+</main>
+
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+           <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+
+
+ <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+
+<script>
+function highlight(element) {
+  const img = element.querySelector('img');
+  if (img.classList.contains('highlighted')) {
+    img.classList.remove('highlighted');
+  } else {
+    document.querySelectorAll('img').forEach(i => i.classList.remove('highlighted'));
+    img.classList.add('highlighted');
+  }
+}
+</script>
+
+
+<script>
+function highlight(element) {
+  const img = element.querySelector('img');
+  if (img.classList.contains('highlighted')) {
+    img.classList.remove('highlighted');
+  } else {
+    document.querySelectorAll('img').forEach(i => i.classList.remove('highlighted'));
+    img.classList.add('highlighted');
+  }
+}
+</script>
+
+<script>
+    function highlight(element) {
+  element.classList.add('active-highlight');
+  setTimeout(() => {
+    element.classList.remove('active-highlight');
+  }, 600);
+}
+
+</script>
+
+<script>
+  function highlight(element) {
+    // Reset all
+    const items = document.querySelectorAll('.section.geo-business .activity-box');
+    items.forEach(box => {
+      box.style.backgroundColor = "#fff";
+      box.style.boxShadow = "none";
+    });
+
+    // Highlight current
+    const selected = element.querySelector('.activity-box');
+    if (selected) {
+      selected.style.backgroundColor = "#ffeef5";
+      selected.style.boxShadow = "0 0 15px rgba(255, 192, 203, 0.4)";
+    }
+  }
+</script>
+
+
+
+<script>
+  function animateCareer(section) {
+    const img = document.getElementById("careerImg");
+    img.style.transform = "scale(1.05)";
+    setTimeout(() => {
+      img.style.transform = "scale(1)";
+    }, 500);
+  }
+</script>
+
+<script>
+   function animateHolidayImg() {
+    const img = document.getElementById("holidayImg");
+    img.style.transform = "scale(1.05)";
+  }
+
+  function resetHolidayImg() {
+    const img = document.getElementById("holidayImg");
+    img.style.transform = "scale(1)";
+  }
+  const glowBtn = document.querySelector('.glow-button');
+  glowBtn.addEventListener('mouseover', () => {
+    glowBtn.style.boxShadow = '0 0 25px rgba(255, 110, 196, 0.9)';
+  });
+  glowBtn.addEventListener('mouseout', () => {
+    glowBtn.style.boxShadow = '0 0 15px rgba(255, 110, 196, 0.6)';
+  });
+   
+</script>
+ 
+</body>
+</html>

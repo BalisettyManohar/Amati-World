@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/about.css" rel="stylesheet">
+   <link href="assets/css/creative.css" rel="stylesheet">
+
+
+  <!-- =======================================================
+  * Template Name: Scout
+  * Template URL: https://bootstrapmade.com/scout-bootstrap-multipurpose-template/
+  * Updated: May 05 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+ /* Section and image styling */
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Centered heading over image */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-family: 'Droid Sans', Arial, sans-serif;
+  opacity: 0;
+  transform: translate(-50%, -40%);
+  animation: fadeSlideIn 1s ease-out forwards;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 1.5rem;
+    padding: 8px 20px;
+  }
+}
+</style>
+<style>
+  .sub-grid .sub-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1rem;
+    background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+
+  .sub-grid .sub-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .sub-grid .sub-item img {
+    transition: transform 0.3s ease;
+  }
+
+  .sub-grid .sub-item:hover img {
+    transform: scale(1.1);
+  }
+</style>
+<style>
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+<!-- Translator Placement -->
+<div id="google_translate_element"></div>
+
+<!-- Translator Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+       // Site starts in Italian
+      includedLanguages: 'it,en,de,fr,es,zh-CN', // Allowed translations
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li><a href="global.html">Global Travel</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+           
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+
+
+
+<section class="hero-section animated-section">
+  <div class="heading-wrapper fade-in">
+    <h2 class="section-heading">Creative School</h2>
+  </div>
+
+  <!-- Full Width Image with Hover Effect -->
+  <div class="image-wrapper zoom-on-hover">
+    <img src="assets/img/creative/1.png" alt="Creative Language Icon" class="hero-image" />
+  </div>
+
+  <!-- Centered Animated Text Section -->
+ 
+</section>
+
+<!-- 🔥 CSS Enhancements -->
+<style>
+/* Base Animations */
+@keyframes fadeSlideUp {
+  0% { opacity: 0; transform: translateY(40px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes zoomIn {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
+}
+
+/* Section Wrapper */
+.animated-section {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+/* Image Hover Effect */
+.image-wrapper {
+  overflow: hidden;
+}
+.zoom-on-hover img {
+  width: 100%;
+  transition: transform 0.6s ease;
+}
+.zoom-on-hover img:hover {
+  transform: scale(1.08);
+}
+
+/* Heading Animation */
+.fade-in {
+  animation: fadeSlideUp 1.2s ease-out forwards;
+}
+
+/* Content Animation */
+.animated-content .content-wrapper {
+  max-width: 1000px;
+  margin: auto;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-in-out;
+}
+.animated-content.visible .content-wrapper {
+  opacity: 1;
+  transform: translateY(0);
+}
+.content-wrapper h2 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.content-wrapper p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+  margin-top: 20px;
+}
+</style>
+<style>
+  .sub-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .sub-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+  }
+
+  .sub-item img {
+    transition: transform 0.3s ease;
+  }
+
+  .sub-item:hover img {
+    transform: scale(1.1);
+  }
+</style>
+
+
+<!-- 🚀 Scroll Animation Activation -->
+<script>
+window.addEventListener('scroll', () => {
+  const content = document.querySelector('.animated-content');
+  const sectionTop = content.getBoundingClientRect().top;
+  const trigger = window.innerHeight * 0.85;
+
+  if (sectionTop < trigger) {
+    content.classList.add('visible');
+  }
+});
+</script>
+
+
+
+<!-- Paragraph below image -->
+<div style="text-align: center; padding: 20px;">
+  <p style="max-width: 700px; margin: 0 auto; font-size: 1.1rem; color: #555;">
+    Explore diverse languages and creative activities in an immersive and playful environment that inspires growth and expression.
+  </p>
+</div>
+
+<!-- Creative Language School -->
+<section class="section creative-language" id="language">
+  <div class="sub-section">
+    <h3 style="text-align: center;">Creative School For Innovation</h3>
+    <div class="sub-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/italian.jpg" alt="Italian Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Italian</strong> – Learn expressive communication through stories and local culture.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/english.png" alt="English Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>English</strong> – Practice fluency and creativity with global perspectives.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/germany.png" alt="German Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>German</strong> – Develop structure and logic through interactive language learning.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/french.png" alt="French Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>French</strong> – Embrace culture and emotion through vibrant French lessons.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/spain.png" alt="Spanish Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Spanish</strong> – Discover rhythm and storytelling in Spanish expression.</p>
+      </div>
+
+      <div class="sub-item" onclick="highlight(this)" style="text-align: center;">
+        <img src="assets/img/creative/latin1.jpg" alt="Latin Language" style="width: 120px; height: 120px; object-fit: cover; border-radius: 8px;" />
+        <p><strong>Latin</strong> – Understand roots of modern languages and historical texts.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- Creative Activities Subsection -->
+ <style>
+  .hover-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hover-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+
+  .hover-box img {
+    transition: transform 0.3s ease;
+  }
+
+  .hover-box:hover img {
+    transform: scale(1.05);
+  }
+</style>
+
+<!-- Creative Activities Subsection -->
+<section>
+  <div class="sub-section" style="padding: 2rem;">
+    <h3 style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem;">Creative & Cultural Activities</h3>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; justify-items: center;">
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/photo.jpg" alt="Photography" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Photography</strong><br>Capture stories and emotions through lens.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/board.jpeg" alt="Board Games" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Board Games</strong><br>Logic, fun, and interaction through games.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/cucina.png" alt="Cucina" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Cucina & Nutrition</strong><br>Italian cooking and nutrition.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/sports.png" alt="Sports" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Sports Activities</strong><br>Stay fit, collaborate and build team spirit.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/videograph.jpg" alt="Videography" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Videography</strong><br>Use tools to create powerful visual stories.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/video.png" alt="Video Games" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Video Games</strong><br>Explore game design and playful ethics.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/painting.jpeg" alt="Painting" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Painting</strong><br>Let your colors speak your imagination.</p>
+        </div>
+      </div>
+
+      <div class="activity-item hover-box" onclick="highlight(this)" style="text-align: center;">
+        <div style="padding: 1rem; border: 1px solid #eee; border-radius: 10px; background: #fff;">
+          <img src="assets/img/creative/creative.jpeg" alt="Creative Writing" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;">
+          <p style="margin-top: 10px;"><strong>Creative Writing</strong><br>Express yourself through stories,poems.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- School of Science and Technology -->
+<section class="section science-tech" id="science" style="padding: 60px 20px; background: #fafafa;">
+  <style>
+    .hover-box {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+    }
+    .hover-box img {
+      transition: transform 0.3s ease;
+    }
+    .hover-box:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+
+  <div class="fade-slide" onload="this.classList.add('visible')" 
+     onclick="highlight(this)" 
+     style="display: flex; border: 1px solid #ddd; border-radius: 12px; overflow: hidden; background-color: #fff; margin-bottom: 20px;">
+  </div>
+
+  <div style="text-align: center; margin-bottom: 2rem;">
+    <h2 style="font-size: 2.2rem; color: #333;">School of Science and Technology</h2>
+    <p style="color: #666; max-width: 700px; margin: 0 auto;">
+      Foster STEM skills through interactive labs, coding, robotics, and real-world problem-solving activities.
+    </p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1500px; margin: auto;">
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/technical.png" alt="Technical Drawing" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Technical Drawing</strong><br>Learn design and drafting techniques used in engineering.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/physics.png" alt="Physics" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Physics</strong><br>Explore the forces of nature through hands-on experiments and logic.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/geometry.png" alt="Geometry" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Geometry</strong><br>Understand spatial reasoning through shapes, angles, and theorems.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/chemistry.jpg" alt="Chemistry" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Chemistry</strong><br>Discover the building blocks of matter through reactions and lab work.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/mathematics.png" alt="Mathematics" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Mathematics</strong><br>Strengthen logic and problem-solving through numbers and functions.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/stati.jpg" alt="Statistics" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Statistics</strong><br>Analyze data and uncover patterns with real-life applications.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/science/programing.jpg" alt="Programming" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Programming</strong><br>Build logic and creativity through fun coding projects and games.</p>
+    </div>
+
+    <div style="border: 1px dashed transparent;"></div>
+  </div>
+</section>
+
+<section class="section geo-business" id="geo" style="padding: 40px 20px; background: #f8f9fa;">
+  <div style="text-align: center; margin-bottom: 2rem;">
+    <h2 style="font-size: 2.2rem; color: #333;">Master in International Geo-Business</h2>
+    <p style="color: #666; max-width: 700px; margin: 0 auto;">
+      Gain insights into the global geo-business industry, including geopolitics, logistics, and sustainable economics.
+    </p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1500px; margin: auto;">
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/geography.jpg" alt="Geography" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Geography</strong><br>Explore Earth’s surface, regions, and natural environments.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/statatics.png" alt="Statistics" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Statistics</strong><br>Understand data, analysis, and interpretation in real scenarios.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/history.jpg" alt="Contemporary History" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Contemporary History</strong><br>Study modern global events shaping today’s world.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/world.jpg" alt="World Macroeconomics" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>World Macroeconomics</strong><br>Grasp economic systems, trade, and global finance.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/eng.jpg" alt="English" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>English</strong><br>Improve communication and comprehension in global contexts.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/fre.jpg" alt="French" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>French</strong><br>Explore French culture and advanced linguistic techniques.</p>
+    </div>
+
+    <div class="hover-box" onclick="highlight(this)" style="border: 1px solid #ddd; border-radius: 12px; padding: 15px; background-color: #fff; text-align: center; transition: 0.3s ease;">
+      <img src="assets/img/creative/spa.jpg" alt="Spanish" style="width: 100px; height: 100px; object-fit: cover; border-radius: 8px;" />
+      <p><strong>Spanish</strong><br>Engage with vibrant Spanish-speaking cultures and expression.</p>
+    </div>
+
+    <div style="border: 1px dashed transparent;"></div>
+  </div>
+</section>
+
+
+
+  <!-- Foreign Language Study Holidays -->
+<section class="section language-holidays" id="holidays" 
+         style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #fff0f5; padding: 60px 20px; gap: 40px;"
+         onmouseover="animateHolidayImg()" onmouseout="resetHolidayImg()">
+
+  <!-- Left Side Image -->
+  <div class="image" style="flex: 1; min-width: 280px; text-align: center;">
+    <img id="holidayImg" 
+         src="assets/img/creative/foreignlang.jpg" 
+         alt="Language Holidays"
+         style="width: 100%; max-width: 400px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: transform 0.4s ease;">
+  </div>
+
+  <!-- Right Side Content -->
+  <div class="text" style="flex: 1; min-width: 300px;">
+    <h2 style="font-size: 2rem; color: #333;">Our Foreign Language Study Holidays</h2>
+    <p style="color: #555; font-size: 1.1rem; line-height: 1.6;">
+      Our immersive language holiday programs allow students to learn and practice new languages while exploring cultures around the world. Through travel, homestays, workshops, and fun local activities, language acquisition becomes natural and exciting.
+    </p>
+    <ul style="color: #444; padding-left: 1.2rem; margin-top: 1rem;">
+      <li>✈️ Travel to top European destinations like Italy, Spain, France, and Germany</li>
+      <li>🏡 Live with local host families or stay in immersive language camps</li>
+      <li>🎭 Engage in cultural activities like cooking, games, and art</li>
+      <li>🗣️ Practice daily conversations in real-world settings</li>
+      <li>📚 Small group lessons led by native-speaking tutors</li>
+    </ul>
+
+    <!-- Glowing Button -->
+    <a href="https://www.amatiworld.it/study-holidays" target="_blank" class="glow-button"
+       style="display: inline-block; margin-top: 1.5rem; padding: 12px 25px; font-weight: 600; color: white; background: linear-gradient(90deg, #ff6ec4, #7873f5); text-decoration: none; border-radius: 50px; box-shadow: 0 0 15px rgba(255, 110, 196, 0.6); transition: box-shadow 0.3s ease;">
+      Go to Language Holidays
+    </a>
+  </div>
+</section>
+
+<!-- Career Service Included -->
+<section class="section career-service" id="career" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 60px 20px; background-color: #8d7ce2; gap: 40px;" onmouseover="animateCareer(this)">
+  
+  <!-- Text Content -->
+  <div class="text" style="flex: 1; min-width: 300px; max-width: 600px;">
+    <h2 style="font-size: 2rem; color: #333;">Career Service Included in the Price</h2>
+    <p style="color: #555; font-size: 1.1rem; line-height: 1.7;">
+      Every student benefits from dedicated career planning, internships, and job placement support as part of the curriculum.
+    </p>
+    <p style="color: #444;">
+      Our services include:
+    </p>
+    <ul style="padding-left: 1.2rem; color: #444;">
+      <li>📄 Personalized CV and portfolio workshops</li>
+      <li>🧭 Career coaching & interview simulation</li>
+      <li>🎓 Internship placement and job readiness</li>
+      <li>🎨 UI/UX Design and digital portfolio creation</li>
+      <li>🚀 Startup mentorship & freelance opportunities</li>
+    </ul>
+  </div>
+
+  <!-- Image -->
+  <div class="image" style="flex: 1; min-width: 300px; text-align: center;">
+    <img id="careerImg" src="assets/img/creative/Career.jpeg" alt="Career Services" style="width: 100%; max-width: 400px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); transition: transform 0.4s ease;">
+  </div>
+
+</section>
+
+
+
+
+</main>
+<section style="height:5px">
+<div style="text-align:center; margin-top: -30px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact
+  </button></a>
+</div>
+</section>
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+          <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+ <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+// Highlight image on click
+<script>
+function highlight(element) {
+  const img = element.querySelector('img');
+  if (img.classList.contains('highlighted')) {
+    img.classList.remove('highlighted');
+  } else {
+    document.querySelectorAll('img').forEach(i => i.classList.remove('highlighted'));
+    img.classList.add('highlighted');
+  }
+}
+</script>
+
+
+<script>
+function highlight(element) {
+  const img = element.querySelector('img');
+  if (img.classList.contains('highlighted')) {
+    img.classList.remove('highlighted');
+  } else {
+    document.querySelectorAll('img').forEach(i => i.classList.remove('highlighted'));
+    img.classList.add('highlighted');
+  }
+}
+</script>
+
+<script>
+    function highlight(element) {
+  element.classList.add('active-highlight');
+  setTimeout(() => {
+    element.classList.remove('active-highlight');
+  }, 600);
+}
+
+</script>
+
+<script>
+  function highlight(element) {
+    // Reset all
+    const items = document.querySelectorAll('.section.geo-business .activity-box');
+    items.forEach(box => {
+      box.style.backgroundColor = "#fff";
+      box.style.boxShadow = "none";
+    });
+
+    // Highlight current
+    const selected = element.querySelector('.activity-box');
+    if (selected) {
+      selected.style.backgroundColor = "#ffeef5";
+      selected.style.boxShadow = "0 0 15px rgba(255, 192, 203, 0.4)";
+    }
+  }
+</script>
+
+
+// You can add scroll or hover animations here later if needed
+<script>
+  function animateCareer(section) {
+    const img = document.getElementById("careerImg");
+    img.style.transform = "scale(1.05)";
+    setTimeout(() => {
+      img.style.transform = "scale(1)";
+    }, 500);
+  }
+</script>
+
+<script>
+   function animateHolidayImg() {
+    const img = document.getElementById("holidayImg");
+    img.style.transform = "scale(1.05)";
+  }
+
+  function resetHolidayImg() {
+    const img = document.getElementById("holidayImg");
+    img.style.transform = "scale(1)";
+  }
+  const glowBtn = document.querySelector('.glow-button');
+  glowBtn.addEventListener('mouseover', () => {
+    glowBtn.style.boxShadow = '0 0 25px rgba(255, 110, 196, 0.9)';
+  });
+  glowBtn.addEventListener('mouseout', () => {
+    glowBtn.style.boxShadow = '0 0 15px rgba(255, 110, 196, 0.6)';
+  });
+   
+</script>
+
+</body>
+</html>

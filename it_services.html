@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Scout
+  * Template URL: https://bootstrapmade.com/scout-bootstrap-multipurpose-template/
+  * Updated: May 05 2025 with Bootstrap v5.3.5
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+<style>
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+<!-- Translator Placement -->
+<div id="google_translate_element"></div>
+
+<!-- Translator Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+       // Site starts in Italian
+      includedLanguages: 'it,en,de,fr,es,zh-CN', // Allowed translations
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       <li><a href="global.html">Global Travel</a></li>
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            
+            
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+
+
+<!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-8 text-center" data-aos="fade-up" data-aos-delay="200">
+            <h2 class="section-heading">Your Vision, Our Goal</h2>
+            <p class="lead">
+              Our main goal is to realize your digital vision. Whether you're looking to increase your online visibility, improve user experience, or expand your market, we're here to accompany you every step of the way.
+            </p>
+            <p class="lead">
+              Find out how we can help you build a successful digital future. Contact us today for a free consultation and start your journey to innovation with AmatiWorld.
+            </p>
+          </div>
+        </div>
+
+      
+       <!--<div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-box">
+              <div class="icon-container">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <h4 >Innovation</h4>
+              <p style="text-align: justify;" >Innovation at AmatiWorld means reimagining tradition through a modern lens. We combine time-honored craftsmanship with the latest technologies—3D design, precision laser cutting, and digital guides—to elevate the modeling experience. Our forward-thinking approach ensures every kit offers not just assembly, but discovery, creativity, and a glimpse into the future of modeling.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-box">
+              <div class="icon-container">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h4>Growth</h4>
+              <p style="text-align: justify;">Growth at AmatiWorld is a harmonious blend of tradition and transformation. From our roots in model shipbuilding to becoming a global creative force, we've expanded with purpose and vision. Guided by quality, innovation, and community, we foster continuous improvement—empowering modelers worldwide and evolving our legacy into lasting global impact.
+</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-box">
+              <div class="icon-container">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4>Integrity</h4>
+              <p style="text-align: justify;">At AmatiWorld, integrity is more than a principle—it's our foundation. It guides every decision, every design, and every customer interaction. We honor our commitments, value transparency, and build trust through consistent quality and honesty. Our relationships with modelers, partners, and creators are rooted in respect, responsibility, and unwavering ethical standards.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-box">
+              <div class="icon-container">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Collaboration</h4>
+              <p style="text-align: justify;">working together—it’s about building lasting partnerships, every customer interaction. We engage clients, creators, and communities as co-creators in our journey. Through open dialogue, shared goals, and mutual respect, we foster innovation, spark creativity, and drive success that benefits everyone involved—from passionate hobbyists to global partners.</p>
+            </div>
+          </div>
+        </div>-->
+
+  <div class="container">
+    <div class="row align-items-center about-showcase">
+      
+      <!-- Image Column -->
+      <div class="col-lg-6 order-lg-2" data-aos="fade-left" data-aos-delay="300">
+        <div class="about-image-grid">
+          <img src="assets/img/about/about-15.webp" class="img-fluid img-grid-main" alt="Our company vision" style="height: 300px; width: 100%; object-fit: cover; border-radius: 8px;">
+        </div>
+      </div>
+
+      <!-- Content Column -->
+      <div class="col-lg-6 order-lg-1" data-aos="fade-right" data-aos-delay="200" style="margin-top: -100px;">
+        
+          <h3>Building Your Digital Future with Innovation</h3>
+          <p class="mb-4">
+            In today's digital world, having a well-designed website or app is no longer a luxury, but a necessity. This is where we at AmatiWorld come in. Our start-up stands out for its innovation, quality, and attention to detail—offering tailor-made web solutions to grow your online business.
+          </p>
+          <h5>About Us</h5>
+          <p class="mb-4">
+            AmatiWorld was born from the passion of a group of young professionals in the technology sector, united by the common vision of transforming ideas into digital reality. With a mix of creativity, technical expertise, and a customer-oriented approach, we're ready to build your next big project.
+          </p>
+      
+      </div>
+
+    </div>
+  </div>
+
+<!-- /About Section -->
+    <!-- Stats Section --
+    <section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-in" data-aos-delay="50">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 col-md-12">
+            <div class="stats-overview text-center text-lg-start" data-aos="fade-left" data-aos-delay="300">
+              <h3>Our Impact in Numbers</h3>
+              <p>Driven by excellence and innovation, we’ve earned the trust of clients across industries. Our commitment to delivering value, expertise, and measurable results is reflected in our achievements.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-12">
+            <div class="stats-grid">
+
+              <div class="stats-card hover-effect" data-aos="flip-left" data-aos-delay="200">
+                <div class="stats-icon">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <div class="stats-content">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="3000" data-purecounter-duration="1" class="purecounter"></span><span class="plus">+</span>
+                  </div>
+                  <p>Satisfied Clients</p>
+                </div>
+              </div>
+
+              <div class="stats-card hover-effect" data-aos="flip-left" data-aos-delay="300">
+                <div class="stats-icon">
+                  <i class="bi bi-briefcase-fill"></i>
+                </div>
+                <div class="stats-content">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="2900" data-purecounter-duration="1" class="purecounter"></span><span class="plus">+</span>
+                  </div>
+                  <p>Solutions Delivered</p>
+                </div>
+              </div>
+
+              <div class="stats-card hover-effect" data-aos="flip-left" data-aos-delay="400">
+                <div class="stats-icon">
+                  <i class="bi bi-patch-check-fill"></i>
+                </div>
+                <div class="stats-content">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="1200" data-purecounter-duration="1" class="purecounter"></span><span class="plus">+</span>
+                  </div>
+                  <p>Hours of Consultation</p>
+                </div>
+              </div>
+
+              <div class="stats-card hover-effect" data-aos="flip-left" data-aos-delay="500">
+                <div class="stats-icon">
+                  <i class="bi bi-people"></i>
+                </div>
+                <div class="stats-content">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="500" data-purecounter-duration="1" class="purecounter"></span><span class="plus">+</span>
+                  </div>
+                  <p>Dedicated Experts</p>
+                </div>
+              </div>
+
+            </div>
+            
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- /Stats Section -->
+
+
+   <!-- Services Section -->
+<section id="services" class="services section" style="margin-top: -50px;">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Our Services</h2>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="services-row">
+      <div class="row">
+        <div class="col-lg-4">
+         
+          <div class="services-image-container" data-aos="fade-up" data-aos-delay="200">
+            <div class="services-image" style="margin-top: 30px;height: fit-content;">
+              <img src="assets/img/ser1.png" alt="Services" class="img-fluid">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="services-grid">
+            <div class="row gy-4" style="font-size: small;">
+
+              <!-- Service Item 1 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                  <div class="service-content text-center">
+                    <div class="service-icon">
+                      <i class="bi bi-window"></i>
+                    </div>
+                    <div class="service-info">
+                      <h3><a href="#">Custom Websites</a></h3>
+                      <p>We design and develop professional websites optimized for performance and SEO, tailored to reflect your brand identity.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Service Item 2 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-card">
+                  <div class="service-content text-center">
+                    <div class="service-icon">
+                      <i class="bi bi-phone"></i>
+                    </div>
+                    <div class="service-info">
+                      <h3><a href="#">Mobile Applications</a></h3>
+                      <p>We build intuitive and high-performing mobile apps for both iOS and Android with outstanding UX/UI design.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Service Item 3 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-card">
+                  <div class="service-content text-center">
+                    <div class="service-icon">
+                      <i class="bi bi-cart"></i>
+                    </div>
+                    <div class="service-info">
+                      <h3><a href="#">E-commerce</a></h3>
+                      <p>We develop secure and scalable online stores with inventory management, payment integration, and analytics tools.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Service Item 4 -->
+              <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-card">
+                  <div class="service-content text-center">
+                    <div class="service-icon">
+                      <i class="bi bi-tools"></i>
+                    </div>
+                    <div class="service-info">
+                      <h3><a href="#">Support & Maintenance</a></h3>
+                      <p>We provide continuous support and maintenance to ensure your website or app remains updated and performs optimally.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div> <!-- row end -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section><!-- /Services Section -->
+
+
+
+   <!-- Faq Section -->
+<section id="faq" class="faq section" style="margin-top: -50px;">
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Why Choose Us?</h2>
+    <p>Discover what sets AmatiWorld apart and why we're the right partner for your digital transformation.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+
+        <div class="faq-list">
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+            <h3>
+              <span class="num">1</span>
+              <span class="question">Tailor-made Solutions</span>
+              <i class="bi bi-plus-lg faq-toggle"></i>
+            </h3>
+            <div class="faq-content">
+              <p>Every project is different, and we are committed to understanding your specific needs to create customized solutions that meet your business goals.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <h3>
+              <span class="num">2</span>
+              <span class="question">Experienced Team</span>
+              <i class="bi bi-plus-lg faq-toggle"></i>
+            </h3>
+            <div class="faq-content">
+              <p>Our team is made up of developers, designers, and digital marketing specialists, all with years of experience and a passion for innovation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+            <h3>
+              <span class="num">3</span>
+              <span class="question">Transparency and Communication</span>
+              <i class="bi bi-plus-lg faq-toggle"></i>
+            </h3>
+            <div class="faq-content">
+              <p>We believe in total transparency. We will keep you updated at every stage of the project and welcome your feedback.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+            <h3>
+              <span class="num">4</span>
+              <span class="question">Competitive Pricing</span>
+              <i class="bi bi-plus-lg faq-toggle"></i>
+            </h3>
+            <div class="faq-content">
+              <p>We offer a high-quality service at prices that are affordable even for small and medium-sized businesses.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="faq-cta text-center mt-5" data-aos="fade-up" data-aos-delay="600">
+          <p>Still have questions? Our team is happy to assist you.</p>
+          <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /Faq Section -->
+
+    <!-- Team Section --
+    <section id="team" class="team section">
+      <!-- Section Title --
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title --
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-4 team-intro" data-aos="fade-right" data-aos-delay="200">
+            <div class="team-intro-content">
+              <h2>Meet Our Experts</h2>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dui sed justo finibus, in gravida felis iaculis. Suspendisse potenti.</p>
+              <div class="team-navigation">
+                <button class="team-nav-prev"><i class="bi bi-arrow-left"></i></button>
+                <button class="team-nav-next"><i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 team-carousel-wrap">
+            <div class="team-carousel swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 800,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": 1,
+                  "spaceBetween": 20,
+                  "navigation": {
+                    "nextEl": ".team-nav-next",
+                    "prevEl": ".team-nav-prev"
+                  },
+                  "breakpoints": {
+                    "576": {
+                      "slidesPerView": 2,
+                      "spaceBetween": 20
+                    },
+                    "992": {
+                      "slidesPerView": 2,
+                      "spaceBetween": 30
+                    }
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="member-card">
+                    <div class="member-image">
+                      <img src="assets/img/person/person-m-3.webp" class="img-fluid" alt="" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                      <h3>Marcus Wilson</h3>
+                      <span>Chief Technology Officer</span>
+                      <div class="member-social">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                      </div>
+                      <div class="member-bio">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End slide item --
+
+                <div class="swiper-slide">
+                  <div class="member-card">
+                    <div class="member-image">
+                      <img src="assets/img/person/person-f-5.webp" class="img-fluid" alt="" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                      <h3>Sophia Reynolds</h3>
+                      <span>Product Designer</span>
+                      <div class="member-social">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                      </div>
+                      <div class="member-bio">
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End slide item --
+
+                <div class="swiper-slide">
+                  <div class="member-card">
+                    <div class="member-image">
+                      <img src="assets/img/person/person-m-8.webp" class="img-fluid" alt="" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                      <h3>Daniel Chen</h3>
+                      <span>Marketing Specialist</span>
+                      <div class="member-social">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                      </div>
+                      <div class="member-bio">
+                        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End slide item --
+
+                <div class="swiper-slide">
+                  <div class="member-card">
+                    <div class="member-image">
+                      <img src="assets/img/person/person-f-9.webp" class="img-fluid" alt="" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                      <h3>Olivia Thompson</h3>
+                      <span>Lead Developer</span>
+                      <div class="member-social">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                      </div>
+                      <div class="member-bio">
+                        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End slide item --
+
+                <div class="swiper-slide">
+                  <div class="member-card">
+                    <div class="member-image">
+                      <img src="assets/img/person/person-m-12.webp" class="img-fluid" alt="" loading="lazy">
+                    </div>
+                    <div class="member-info">
+                      <h3>Jason Parker</h3>
+                      <span>UI/UX Designer</span>
+                      <div class="member-social">
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                      </div>
+                      <div class="member-bio">
+                        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End slide item --
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- /Team Section -->
+<section class="scroll-wrapper" style="padding: 20px; background-color: #fff; font-family: Arial, sans-serif;">
+  <div class="grid-container" style="display: grid; grid-template-columns: repeat(3, 1fr);
+ gap: 20px; justify-items: center;">
+    
+    <div class="travel-card" style="width: 100%; max-width: 450px; background: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; animation: fadeInScale 1s ease-in-out forwards;">
+      <img src="assets/img/p-g/t1.jpg" style="width: 100%; height: 200px; object-fit: cover;">
+     
+    </div>
+
+    <div class="travel-card" style="width: 100%; max-width: 450px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; animation: fadeInScale 1.2s ease-in-out forwards;">
+      <img src="assets/img/p-g/t2.jpg" style="width: 100%; height: 200px; object-fit: cover;">
+      
+    </div>
+
+    <div class="travel-card" style="width: 100%; max-width: 450px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; animation: fadeInScale 1.4s ease-in-out forwards;">
+      <img src="assets/img/p-g/t3.jpg" style="width: 100%; height: 200px; object-fit: cover;">
+      
+    </div>
+
+  </div>
+</section>
+
+<style>
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+
+
+</main>
+<section style="height:2px">
+<div style="text-align:center; margin-top: -50px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact
+  </button></a>
+</div>
+</section>
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+           <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+</body>
+
+</html>

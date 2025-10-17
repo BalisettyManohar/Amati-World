@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Amati World</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/about.css" rel="stylesheet">
+
+  <style>
+    /* Hero Image Zoom In-Out */
+    .hero-image {
+      animation: zoomInOut 10s ease-in-out infinite alternate;
+      transform-origin: center center;
+    }
+
+    @keyframes zoomInOut {
+      0% {
+        transform: scale(1);
+      }
+      100% {
+        transform: scale(1.06);
+      }
+    }
+
+    /* Card Entry & Hover Effects */
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      transform: translateY(20px);
+      opacity: 0;
+      animation: fadeInCard 0.6s ease-out forwards;
+    }
+
+    .card:hover {
+      transform: scale(1.03) translateY(-5px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    @keyframes fadeInCard {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Fade-in Sections */
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+   <style>
+ /* Section and image styling */
+.hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Centered heading over image */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-family: 'Droid Sans', Arial, sans-serif;
+  opacity: 0;
+  transform: translate(-50%, -40%);
+  animation: fadeSlideIn 1s ease-out forwards;
+}
+
+/* Animation */
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 1.5rem;
+    padding: 8px 20px;
+  }
+}
+</style>
+<style>
+  #google_translate_element {
+    position: fixed;
+    top: 0px;
+    right: 60px;
+    margin-left: 60px;
+    z-index: 9999;
+  }
+</style>
+
+</head>
+
+<body class="index-page">
+<!-- Translator Placement -->
+<div id="google_translate_element"></div>
+
+<!-- Translator Script -->
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+       // Site starts in Italian
+      includedLanguages: 'it,en,de,fr,es,zh-CN', // Allowed translations
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+
+<!-- Google Translate Loader -->
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <header id="header" class="header d-flex align-items-center sticky-top" style="background-color: black;color: white;">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+         <img src="assets/img/logo.webp" alt=""> 
+        <h1 class="sitename" style="color: white;">AmatiWorld</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" >
+        
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="about.html">About Us</a></li>
+       
+        <li><a href="master.html">MSc in Geo‑Business</a></li>
+        <li><a href="global.html">Global Travel</a></li>
+        <li class="dropdown">
+          <a href="#"><span>Partners Company</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+           
+            <li>
+              <a href="it_services.html"><span>Thrive IT Services</span> </a>
+              
+            </li>
+          </ul>
+        </li>
+
+        
+        <li><a href="contact.html">Contact</a></li>
+        
+       
+        
+      </ul>
+       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+<main class="main">
+      <script>
+        // Mobile dropdown handling (optional)
+        document.querySelectorAll(".dropdown > a").forEach(link => {
+          link.addEventListener("click", e => {
+            if (window.innerWidth <= 768) {
+              e.preventDefault();
+              link.parentElement.classList.toggle("open");
+            }
+          });
+        });
+      </script>
+
+
+
+
+  <div class="heading-wrapper fade-in" style="margin-top: 20px;">
+    <h2 class="section-heading">Marketing Strategy Overview</h2>
+ 
+  <p style="color: #555; max-width: 700px; margin: 10px auto;">
+      A tailored marketing plan targeting the Italian and Swiss markets, built on a foundation of research, strategic execution, and customer-centric innovation.
+    </p>
+    <!--<h2 class="section-heading" style="font-size: 2.4rem; color: #1a1a1a;">Marketing Strategy Overview</h2>-->
+    
+  </div>
+  
+  
+
+  <!-- Full Width Image with Hover Effect -->
+  <div class="image-wrapper zoom-on-hover">
+    <img src="assets/img/amo-banner.png" alt="Creative Language Icon" class="hero-image" />
+  </div>
+
+  
+
+<section id="marketingSection" style="font-family: Arial, sans-serif; background-color: #f9f9f9; color: #2c3e50; padding: 60px 20px; max-width: 1200px; margin: auto; line-height: 1.6;">
+ 
+
+
+
+
+  <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">1. Market Analysis</h3>
+      <ul>
+        <li><strong>Research:</strong> Study market trends, threats, and competitor strategies to find niche opportunities.</li>
+        <li><strong>Segmentation:</strong> Divide audiences by behavior, interest, and buying patterns for accuracy.</li>
+        <li><strong>Tools Used:</strong> Google Trends, competitor SWOT, surveys, and customer profiling.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">2. Target & Positioning</h3>
+      <ul>
+        <li><strong>Personas:</strong> Identify key customer profiles including age, occupation, and motivations.</li>
+        <li><strong>Brand Voice:</strong> Define emotional appeal and product uniqueness.</li>
+        <li><strong>Differentiation:</strong> Focus on benefits exclusive to your service vs competitors.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">3. SMART Goals</h3>
+      <ul>
+        <li><strong>Specific:</strong> Define actionable KPIs like site visits, leads, or conversion rate.</li>
+        <li><strong>Measurable:</strong> Use dashboards to track metrics weekly/monthly.</li>
+        <li><strong>Time-bound:</strong> Campaigns run in 30, 60, or 90-day sprints.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">4. Marketing Channels</h3>
+      <ul>
+        <li><strong>Social Media:</strong> Leverage reels, stories, and influencers.</li>
+        <li><strong>Inbound:</strong> Blogs, SEO articles, and gated PDFs.</li>
+        <li><strong>Outbound:</strong> Email campaigns, paid ads, and B2B outreach.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">5. Content Strategy</h3>
+      <ul>
+        <li><strong>Storytelling:</strong> Build a brand arc relatable to Swiss/Italian culture.</li>
+        <li><strong>SEO:</strong> Include keywords like "artigianale", "innovativo", and "Swiss Made".</li>
+        <li><strong>Calendar:</strong> Plan posts around national holidays and trends.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">6. Execution Plan</h3>
+      <ul>
+        <li><strong>CRM Tools:</strong> Automate follow-ups and lead scoring.</li>
+        <li><strong>Automation:</strong> Tools like Mailchimp, Buffer, Zapier for workflows.</li>
+        <li><strong>Weekly Review:</strong> Adjust based on mid-campaign results.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">7. Monitoring & KPIs</h3>
+      <ul>
+        <li><strong>KPIs:</strong> CTR, CPL, ROI, engagement, bounce rate.</li>
+        <li><strong>A/B Testing:</strong> Optimize ad creatives and CTAs.</li>
+        <li><strong>Reports:</strong> Weekly dashboards and strategy alignment.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">8. Retention Strategy</h3>
+      <ul>
+        <li><strong>Customer Service:</strong> Fast response and empathy-driven support.</li>
+        <li><strong>Loyalty:</strong> Email sequences for anniversaries and rewards.</li>
+        <li><strong>Feedback:</strong> Monthly NPS & Google review requests.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">9. Innovation & Scale</h3>
+      <ul>
+        <li><strong>Markets:</strong> Launch in Ticino and Lombardy with local partners.</li>
+        <li><strong>Partnerships:</strong> Co-branded promotions and fairs.</li>
+        <li><strong>Product Dev:</strong> Use surveys for feature testing.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: 0.3s ease;">
+      <h3 style="color: #1a1a1a;">10. Review & Update</h3>
+      <ul>
+        <li><strong>Monthly Review:</strong> Strategic sync with stakeholders.</li>
+        <li><strong>Adaptation:</strong> Rework campaigns based on audience behavior.</li>
+        <li><strong>Competitor Watch:</strong> Stay ahead with alert tools and intel.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  @keyframes fadeSlideIn {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  .animated-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideIn 0.6s ease-out forwards;
+  }
+
+  .animated-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  }
+</style>
+<script>
+  window.onload = function () {
+    const section = document.getElementById("marketingSection");
+    section.style.opacity = "1";
+    section.style.transform = "translateY(0)";
+  };
+</script>
+
+</main>
+
+<section style="height:5px">
+<div style="text-align:center; margin-top: -30px; padding-right: 20px;">
+  <a href="contact.html"><button style="
+    background-color: #26609a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    heigth: 20px;
+    width: 200px;
+  " >
+    Contact
+  </button></a>
+</div>
+</section>
+
+<footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="assets/img/logo.webp" alt="">
+            <span class="sitename">AmatiWorld</span>
+          </a>
+          <p style="text-align:left;">At Amati World, we are committed to delivering high-quality education that empower student to improve their quality of life.</p>
+        </div>
+
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="master.html">MSc in Geo‑Business</a></li>
+            <li><a href="global.html">Global Travel</a></li>
+            
+          </ul>
+        </div>
+       
+        <div class="col-lg-4 col-md-3 footer-links">
+          <h4>Address</h4>
+          <ul>
+            <li style="display: flex; align-items: flex-start;">
+              <a style="min-width: 80px;">Location :</a>
+              Via Abbondio Sangiorgio<br>21056 Induno Olona, VA <br>Italy
+            </li>
+           <li>Phone: &nbsp;<a href="https://api.whatsapp.com/send/?phone=393492911392">+39 3492911392</a></li>
+            <li>Email id :&nbsp;  fabio93pinta@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+     
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>2025</span> <strong class="px-1 sitename"><a href="index.html">Amati World</a></strong> | <span>All Rights Reserved</span></p>
+      
+    </div>
+
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const cards = document.querySelectorAll(".card");
+      const cardObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.animationDelay = `${entry.target.dataset.delay || 0}s`;
+            entry.target.classList.add("animated-card");
+            cardObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      cards.forEach(card => cardObserver.observe(card));
+
+      const sections = document.querySelectorAll(".fade-in-section");
+      const sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            sectionObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      sections.forEach(section => sectionObserver.observe(section));
+    });
+  </script>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+
+
